@@ -1,55 +1,65 @@
-Hi, I’m Ntale Kasim
+<div align="center">
 
-Welcome to my GitHub profile. I am a technology-focused problem solver with interests in software engineering, IT support, AI-driven applications, automation, and digital innovation.
-I enjoy building practical solutions that help individuals and businesses operate more efficiently—whether through web applications, machine learning tools, or streamlined IT systems.
+# Ntale Kasim
 
-What I Do
+### Software Development · Data Analysis · AI Applications
 
-Software Development – Web apps, APIs, backend systems, and automation tools.
+Computer Science student based in Uganda, building practical software for everyday problems.
 
-AI & Machine Learning Projects – Intelligent systems, trading models, and conversational AI.
+[Explore my projects](https://github.com/kasimntale?tab=repositories) · [View my portfolio source](https://github.com/kasimntale/portfolio)
 
-IT Support & Technical Operations – Troubleshooting, system maintenance, and user support.
+</div>
 
-Digital Product Building – From concept to deployment (web apps, tools, dashboards).
+---
 
-Current Focus
+## About me
 
-Building intelligent tools with AI and automation
+I build web applications, automation tools, and data projects, with a growing focus on offline-first experiences and AI-powered software. I’m interested in products that work well under real-world constraints, including limited connectivity and modest hardware.
 
-Developing cloud-based and offline software solutions
+Alongside my Computer Science studies at Metropolitan International University, I’m developing my skills in software engineering, data science, and machine learning. My experience in data annotation and quality review also shapes how I think about accuracy, consistency, and reliable systems.
 
-Exploring predictive models for financial markets
+## Selected projects
 
-Strengthening full-stack development expertise (MERN stack, Python, Node.js)
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| **[KCM Trading Journal](https://github.com/kasimntale/Trade-Journal)** | A local-first trading journal with trade logging, performance calendars, equity charts, and browser-based storage. | Next.js, TypeScript, Dexie, Recharts |
+| **[East Africa Mobile Money Adoption](https://github.com/kasimntale/east-africa-mobile-money)** | An analysis of World Bank Global Findex data across Uganda, Kenya, Tanzania, and Rwanda, with data cleaning, comparative metrics, and visual reports. | Python, data analysis, visualization |
 
-Enhancing skills for remote technical roles
+[Browse all repositories →](https://github.com/kasimntale?tab=repositories)
 
-Skills & Technologies
+## Technologies I work with
 
-Programming: Python, JavaScript, Node.js
+**Application development**
 
-Web Development: HTML, CSS, React, Streamlit
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Data & ML: Pandas, Scikit-learn, Jupyter
+**Data and machine learning**
 
-Dev Tools: Git, GitHub, VS Code
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-IT Support: Networking, troubleshooting, system administration
+**Tools**
 
-Projects (Highlights)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 
-AI-Powered Trading Tools
-Machine learning models and dashboards designed for analyzing and predicting market movements.
+## Current focus
 
-Automation & Productivity Apps
-Tools that simplify tasks such as data entry, reporting, and user interactions.
+- Building reliable applications with clear interfaces and useful workflows.
+- Exploring offline-first storage and synchronization.
+- Strengthening data analysis and machine learning through practical projects.
+- Learning Flutter for mobile application development.
 
-Web Applications
-Functional and responsive apps built with frameworks like MERN and Streamlit.
+## Collaboration
 
-More projects coming soon.
-<!---
-kasimntale/kasimntale is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m interested in open-source projects, practical AI tools, and software that solves problems for individuals and businesses in Uganda and beyond.
+
+Explore the linked repositories to see my work, report an issue, or suggest an improvement.
