@@ -16,7 +16,7 @@ Computer Science student based in Uganda, building practical software for everyd
 
 I build web applications, automation tools, and data projects, with a growing focus on offline-first experiences and AI-powered software. I’m interested in products that work well under real-world constraints, including limited connectivity and modest hardware.
 
-Alongside my Computer Science studies at Metropolitan International University, I’m developing my skills in software engineering, data science, and machine learning. My experience in data annotation and quality review also shapes how I think about accuracy, consistency, and reliable systems.
+Alongside my Computer Science studies, I’m developing my skills in software engineering, data science, and machine learning. My experience in data annotation and quality review also shapes how I think about accuracy, consistency, and reliable systems.
 
 ## Selected projects
 
