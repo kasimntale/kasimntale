@@ -1,65 +1,68 @@
-<div align="center">
-
 # Ntale Kasim
 
-### Software Development · Data Analysis · AI Applications
+**Software development · Data engineering · Open-source software**
 
-Computer Science student based in Uganda, building practical software for everyday problems.
+Computer Science student based in Uganda, building practical applications and reliable data tools. Creator and lead maintainer of **[UGData](https://github.com/kasimntale/UGData)**, an open-source Python library for Ugandan statistics and historical geographic data.
 
-[Explore my projects](https://github.com/kasimntale?tab=repositories) · [View my portfolio source](https://github.com/kasimntale/portfolio)
+[Portfolio source](https://github.com/kasimntale/portfolio) · [All repositories](https://github.com/kasimntale?tab=repositories) · [UGData documentation](https://kasimntale.github.io/UGData/)
 
-</div>
+## Selected repositories
 
----
-
-## About me
-
-I build web applications, automation tools, and data projects, with a growing focus on offline-first experiences and AI-powered software. I’m interested in products that work well under real-world constraints, including limited connectivity and modest hardware.
-
-Alongside my Computer Science studies, I’m developing my skills in software engineering, data science, and machine learning. My experience in data annotation and quality review also shapes how I think about accuracy, consistency, and reliable systems.
-
-## Selected projects
-
-| Project | What it does | Technologies |
+| Project | Description | Technologies |
 | --- | --- | --- |
-| **[KCM Trading Journal](https://github.com/kasimntale/Trade-Journal)** | A local-first trading journal with trade logging, performance calendars, equity charts, and browser-based storage. | Next.js, TypeScript, Dexie, Recharts |
-| **[East Africa Mobile Money Adoption](https://github.com/kasimntale/east-africa-mobile-money)** | An analysis of World Bank Global Findex data across Uganda, Kenya, Tanzania, and Rwanda, with data cleaning, comparative metrics, and visual reports. | Python, data analysis, visualization |
+| **[UGData](https://github.com/kasimntale/UGData)** · [PyPI](https://pypi.org/project/ugdata/) · [Docs](https://kasimntale.github.io/UGData/) | Published Python library with 29 reviewed datasets, versioned snapshots, offline recovery, statistical validation and optional GIS support. | Python, pandas, GeoPandas, GitHub Actions |
+| **[MirrorLoad](https://github.com/kasimntale/MirrorLoad)** | Experimental desktop testing tool for authorized HTTP and browser workloads, with isolated sessions, resource controls and local reporting. | Tauri, React, Go, Playwright, SQLite |
+| **[Simunel Africa](https://github.com/kasimntale/simunel-africa)** | Business website for a logistics and international trade company, with quotation and enquiry workflows, search optimization and prerendering. | React, TypeScript, Vite, Tailwind CSS |
+| **[KCM Trading Journal](https://github.com/kasimntale/Trade-Journal)** | Local-first trading journal with trade logging, performance calendars, equity charts and browser-based persistence. | Next.js, TypeScript, Dexie, Recharts |
+| **[East Africa Mobile Money Adoption](https://github.com/kasimntale/east-africa-mobile-money)** | Reproducible analysis of World Bank Global Findex survey data across Uganda, Kenya, Tanzania and Rwanda. | Python, pandas, data visualization |
 
-[Browse all repositories →](https://github.com/kasimntale?tab=repositories)
+## Featured open-source release
 
-## Technologies I work with
+### UGData v0.1.0
 
-**Application development**
+[![PyPI](https://img.shields.io/pypi/v/ugdata?label=PyPI&style=flat-square)](https://pypi.org/project/ugdata/)
+[![CI](https://github.com/kasimntale/UGData/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kasimntale/UGData/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://github.com/kasimntale/UGData/blob/main/LICENSE)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+- 29 reviewed datasets covering demographics, economics, health, education, infrastructure, agriculture, technology and historical geography.
+- 14,352 statistical source rows, with source nulls and provenance preserved.
+- Cross-platform CI covering Windows, Ubuntu and native Apple Silicon macOS on Python 3.10–3.15.
+- Reproducible package builds, verified historical WDI snapshots and protected package publishing.
 
-**Data and machine learning**
+```bash
+pip install ugdata
+```
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+```python
+import ugdata as ug
 
-**Tools**
+population = ug.load("population.national", start_year=2000)
+print(population.tail())
+```
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+[Dataset catalog](https://kasimntale.github.io/UGData/catalog.html) · [Release notes](https://github.com/kasimntale/UGData/releases/tag/v0.1.0)
 
-## Current focus
+## Technical toolkit
 
-- Building reliable applications with clear interfaces and useful workflows.
-- Exploring offline-first storage and synchronization.
-- Strengthening data analysis and machine learning through practical projects.
-- Learning Flutter for mobile application development.
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript |
+| Web development | React, Next.js, Vite, Node.js, Tailwind CSS |
+| Data and analytics | pandas, NumPy, GeoPandas, Jupyter, Matplotlib |
+| Storage and persistence | SQLite, IndexedDB, Dexie, Supabase |
+| Engineering and delivery | Git, GitHub Actions, pytest, Ruff, PyPI |
+| Currently learning | Flutter, machine learning, distributed systems |
+
+## About my work
+
+I focus on software that is usable, maintainable and reliable under real-world constraints, including limited connectivity and modest hardware. My interests span offline-first applications, data pipelines, developer tooling and applied AI.
+
+My background in data annotation and quality review informs my approach to validation, consistency and reproducibility. Alongside my Computer Science studies, I continue to develop practical software engineering and data science skills through independent projects.
 
 ## Collaboration
 
-I’m interested in open-source projects, practical AI tools, and software that solves problems for individuals and businesses in Uganda and beyond.
+Open to software development opportunities, open-source collaboration and practical data engineering projects in Uganda and internationally.
 
-Explore the linked repositories to see my work, report an issue, or suggest an improvement.
+Explore my repositories, raise an issue or suggest an improvement.
+
+[Browse all repositories](https://github.com/kasimntale?tab=repositories)
